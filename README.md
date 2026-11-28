@@ -2,7 +2,7 @@
 
 **Un jeu d'action-stratégie microscopique, jouable dans le navigateur.**
 
-Jouer gratuitement : **[damballah.itch.io/microspore](https://damballah.itch.io/microspore)**
+Jouer gratuitement : **[damballah.itch.io/microspore](https://damballah.itch.io/microspore)** et ici **[damballah.github.io/microspore](https://damballah.github.io/microspore)**
 
 <table border="0" style="border: none; border-collapse: collapse; width: 100%;">
   <tr style="border: none;">
