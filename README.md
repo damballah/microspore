@@ -7,19 +7,19 @@ Jouer gratuitement : **[damballah.itch.io/microspore](https://damballah.itch.io/
 <table border="0" style="border: none; border-collapse: collapse; width: 100%;">
   <tr style="border: none;">
     <td align="center" style="border: none; padding: 4px;">
-      <img src="assets/preview1.png" alt="Aperçu 1" width="100%" />
+      <img src="images/capture_ecran_accueil.png" alt="Début de partie" width="100%" />
     </td>
     <td align="center" style="border: none; padding: 4px;">
-      <img src="assets/preview2.png" alt="Aperçu 2" width="100%" />
+      <img src="images/capture_fiche_microbe.png" alt="Fiche microbe" width="100%" />
     </td>
     <td align="center" style="border: none; padding: 4px;">
-      <img src="assets/preview3.png" alt="Aperçu 3" width="100%" />
+      <img src="images/capture_jeu_microbe_1.png" alt="Aperçu du jeu avec un microbe" width="100%" />
     </td>
     <td align="center" style="border: none; padding: 4px;">
-      <img src="assets/preview4.png" alt="Aperçu 4" width="100%" />
+      <img src="images/capture_jeu_microbe_2.png" alt="Aperçu du jeu avec un microbe" width="100%" />
     </td>
     <td align="center" style="border: none; padding: 4px;">
-      <img src="assets/preview5.png" alt="Aperçu 5" width="100%" />
+      <img src="images/capture_options.png" alt="Menu d'options" width="100%" />
     </td>
   </tr>
 </table>
