@@ -65,35 +65,6 @@ Tout tient dans **un seul fichier** : `microspore.html`. Pas de serveur, pas d'i
 
 > Les navigateurs bloquent le son tant qu'on n'a pas cliqué ou appuyé sur une touche : la musique démarre à la première interaction, c'est normal.
 
-## Reconstruire le fichier
-
-Le code est découpé en morceaux dans `src/`, et `build.py` les assemble en un seul HTML (images des mains, logo et image titre compris) :
-
-```bash
-python3 build.py
-```
-
-```
-src/
-  00_boot.js      écran de chargement
-  00_i18n.js      traductions (généré par tools/gen_i18n.py)
-  01_core.js      boucle, entrées clavier / manette / tactile
-  02_data.js      espèces, 50 flacons, sauvegarde
-  03_cells.js     amibe, paramécie, Didinium, Stentor, Vampyrella
-  03b_soil.js     Bdellovibrio, Myxococcus, Didymium, Arthrobotrys, nématodes
-  03c_gut.js      Giardia
-  04_world.js     milieux, nourriture, bactéries Gram + / Gram −
-  05_audio.js     musique et bruitages (Web Audio)
-  05_lab.js       animation du laboratoire
-  05_title.js     menu principal animé
-  06_game.js      déroulement d'une partie
-  07_ui.js        interface, biobanque, fiches, options
-tools/            génération des traductions, raccords des manches
-hands/            illustrations des mains et logo
-```
-
-Le rendu passe par [PixiJS v8](https://pixijs.com/) (licence MIT), embarqué dans le fichier.
-
 ## Crédits
 
 - **Conception, illustrations des mains et image titre** : Damballah
